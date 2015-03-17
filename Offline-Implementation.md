@@ -1,0 +1,2 @@
+**MySQLAccessor**
+Used to connect to the SQL database for the purpose of extracting tweets. Has the methods needed to query the db, but as described previously, this is only done once during startup in order to improve performance.
