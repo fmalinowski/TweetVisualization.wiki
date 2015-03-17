@@ -8,6 +8,8 @@ Helps to build the original graph for the offline mode. As referred to previousl
 **HashtagGraph**
 The main storage class for the hashtagGraph generation. This class provides all the accessor methods to add nodes and edges to the graph structure. It also provides methods to increment node and edge weights. Lastly, it provides functionality to compute node and edge radi for d3, and additionally enables the export of node and edge data in JSON format for rendering.
 
+![](http://i.imgur.com/CG6y1R0.png)
+
 **HashtagNode**
 Class for nodes in the hashtagGraph. It provides accessor methods for both setting and getting the node name, Id, type, etc.
 
