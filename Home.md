@@ -1,4 +1,4 @@
-Welcome to the TweetVisualization wiki!
+**Welcome to the TweetVisualization wiki!**
 
 The purpose of this project is to create a tool allowing users to easily search for hashtags and view their connections through a visually appealing interface. To accomplish this goal, Java, Twitter4J, MySQL, and d3js were used.
 
