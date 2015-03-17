@@ -1,3 +1,5 @@
+![](http://i.imgur.com/KuC2cKA.png)
+
 **Main**
 Responsible for starting the serverRunner in either online or offline mode. 
 Arguments are --mode=offline or --mode=online
