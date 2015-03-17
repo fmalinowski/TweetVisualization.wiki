@@ -1,0 +1,5 @@
+Just to re-iterate, the purpose of this project was to create a clean user-interface and backend from scratch that would allow users to search for hashtags being used on Twitter, along with their subsequent connected hashtags, should they exist. Graph analysis was a secondary goal, and due to time constraints, there simply was not enough resources to deliver both a streamlined tool and perform the analysis. However, the tool generated here provides a wealth of network information in a simple, interactive, and easy to understand manner. Below the information presented, there are still many other pieces of data that can be tagged and extracted from the graph, should it be desired. The data is definitely there, and it's ripe for analysis. 
+
+[Link to Google Slides Presentation](https://docs.google.com/presentation/d/18iX84woOTWm_O2a46WVE3a14GQn7_Ugb5K7QBtz3XeU/pub?start=false&loop=false&delayms=3000&slide=id.g8e0f89276_122)
+
+**FIN**
