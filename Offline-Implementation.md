@@ -2,7 +2,7 @@
 Used to connect to the SQL database for the purpose of extracting tweets. Has the methods needed to query the db, but as described previously, this is only done once during startup in order to improve performance.
 
 **HashtagGraphBuilder**
-This class is used to build the complete offline graph in memory based on the data extracted from the tweets MySQL table. This class is called before starting the web server. The purpose is to avoid querying the DB too often in order to provide faster responses to the clients requests. The HashtagGraphBuilder builds an instance of HashtagGraph. The generated hashtagGraph is used to to generate smaller subgraphs upon requests coming from the users, rather than re-polling the SQL db, which can be quite slow.
+This class is used to build the complete offline graph in memory based on the data extracted from the tweets MySQL table. This class is called before starting the web server. The purpose is to avoid querying the DB too often in order to provide faster responses to the clients requests. The HashtagGraphBuilder builds an instance of SortedHashtagGraph (subclass of HashtagGraph). The generated sortedHashtagGraph is used to to generate smaller subgraphs upon requests coming from the users, rather than re-polling the SQL db, which can be quite slow.
 
 ![](http://i.imgur.com/WJg0quw.png)
 
