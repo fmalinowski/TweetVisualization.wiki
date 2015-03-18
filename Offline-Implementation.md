@@ -1,3 +1,6 @@
+**ServerRunner**
+Class that implements a basic web server running on the port 8000. It also retrieves all the data from the MySQL database and generates the whole offline graph through an instance of HashtagGraphBuilder.
+
 **MySQLAccessor**
 Used to connect to the SQL database for the purpose of extracting tweets. Has the methods needed to query the db, but as described previously, this is only done once during startup in order to improve performance.
 
