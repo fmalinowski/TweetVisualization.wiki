@@ -25,4 +25,6 @@ However this doesn't count the edges! Indeed with such a number of nodes, we cou
 Once this subgraph is generated, we return it to the FrontEndGraphBuilder and then the HashtagQueryProcessor that will send it back to the client on a JSON format.
 
 
+Some statistical data are also added in the JSON object such as the number of tweets in which each of the hashtags appears as well as the percentage of tweets that deals with this hashtag, the degree of the node and its popularity rank. Those statistical data are based on the original graph and not on the subgraph in order to give a correct idea of the original graph to the user. All those data are computed on the backend to avoid any loss of performance on the client side.
+
 ![](http://i.imgur.com/WJg0quw.png)
