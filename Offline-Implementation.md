@@ -9,7 +9,7 @@ If a hashtag appears in a tweet and its node representation does not exist, it i
 
 Once the SortedHashtagGraph object is completely generated, the sortGraph() method is called. This method sorts all the nodes and edges according to their popularity (weights of nodes and edges) so that a subset of this graph will be generated with only the most common nodes and edges.
 
-![](http://i.imgur.com/WJg0quw.png)
-
 **FrontEndGraphBuilder**
 This class is used to build the offline graph originally. This is done for the entire graph initially. In this case, with the ~230,000 Superbowl tweets pulled from the MIST Lab at UCSB. From here, queries can then be sent to the graph in order to generate smaller sampled subgraphs, rather than re-polling the SQL db, which can be quite slow.
+
+![](http://i.imgur.com/WJg0quw.png)
