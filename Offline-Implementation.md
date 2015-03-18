@@ -31,3 +31,9 @@ Once this subgraph is generated, we return it to the FrontEndGraphBuilder and th
 Some statistical data are also added in the JSON object such as the number of tweets in which each of the hashtags appears as well as the percentage of tweets that deals with this hashtag, the degree of the node and its popularity rank. Those statistical data are based on the original graph and not on the subgraph in order to give a correct idea of the original graph to the user. All those data are computed on the backend to avoid any loss of performance on the client side.
 
 ![](http://i.imgur.com/WJg0quw.png)
+
+
+Some pictures related to the offline mode:
+
+
+![](http://i61.tinypic.com/2ywfixj.png)
