@@ -18,8 +18,8 @@ The object instanciates a FrontEndGraphBuilder, which will create a subgraph (*F
 
 
 **FrontEndGraphBuilder**
-This class is used to build the offline graph that will be displayed on the user's browser, that is to say the sub graph of the original one. That "small" graph is generated upon a request from a user.  
-We select the 20 most popular nodes from the SortedHashtagGraph (original graph) linked to the requested hashtag. Then for each of those 20 hashtags, we look for 5 hashtags that are linked to them. If among those 5 new hashtags, we get a hashtag that has already been selected during the first selection, we select a new node.  Then for the last hop, we select 2 hashtags linked to the 5 nodes retrieved the last step.  
+This class is used to build the offline graph that will be displayed on the user's browser, that is to say the sub graph of the original one. That "small" graph is generated upon a request from an user.  
+We select the 20 most popular nodes from the SortedHashtagGraph (original graph) linked to the requested hashtag. Then for each of those 20 hashtags, we look for 5 hashtags that are linked to them. If among those 5 new hashtags, we get a hashtag that has already been selected during the first selection, we select a new node.  Then for the last hop, we select 2 hashtags linked to the 5 nodes retrieved in the last step.  
 At the end of the process, we end up with 200 nodes which is an acceptable number of nodes for the display of the graph with D3 without having an important impact on the reactivity of the graph on the user's side.  
 However this doesn't count the edges! Indeed with such a number of nodes, we could get "200 chooses 2" edges that is to say about 20,000 edges. However, with the tweets that we handle in our project, about 1200/1300 edges are displayed in the worst cases.  
 Once this subgraph is generated, we return it to the FrontEndGraphBuilder and then the HashtagQueryProcessor that will send it back to the client on a JSON format.
