@@ -15,3 +15,9 @@ The offline mode was run with a database holding around 230,000 tweets, which is
 The online mode pulls data live from Twitter, and as such does not construct as large of a graph due to query limitations (roughly 180 requests per 15 minutes). This does not impact performance too greatly, as if we were to perform wider searches with more requests, d3js and the frontend would not be able to handle the sheet number of nodes and edges without performance deterioration.
 
 ![](http://i.imgur.com/g77QmrQ.png)
+
+Two videos of about 9 minutes are available on youtube to see both the online and offline modes.
+
+[![Twitter hashtag network visualization (online mode)](http://img.youtube.com/vi/UKiKa1p0JzQ/0.jpg)](http://www.youtube.com/watch?v=UKiKa1p0JzQ)
+
+[![Twitter hashtag network visualization (offline mode)](http://img.youtube.com/vi/_T1SQrt-P6U/0.jpg)](http://www.youtube.com/watch?v=_T1SQrt-P6U)
