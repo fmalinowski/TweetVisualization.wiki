@@ -4,7 +4,7 @@ _Project done by Wei Dai and Francois Malinowski for the Network Science class a
 
 ![](http://i.imgur.com/dtx4BVm.png)
 
-The purpose of this project is to create a tool allowing users to easily search for hashtags and view their connections through a visually appealing interface. To accomplish this goal, Java, Twitter4J, MySQL, and d3js were used.
+The purpose of this project is to create a tool allowing users to easily search for hashtags and view their connections through a visually appealing interface. We can see how different ideas are interconnected on Twitter, their strength as well as the strength of the connections between ideas. To accomplish this goal, Java, Twitter4J, MySQL, and d3js were used.
 
 Essentially, this tool can be run in both online and offline modes. The offline mode provides an interface for using stored tweets extracted previously, which can be imported via a SQL database. On the other hand, the online implementation makes use of the Twitter REST API in order to pull tweets from the Internet. Both of these implementations share some graph generation methods, and the same front-end. However, due to constraints such as graph size, and resource limitations, there are some key differences as well. 
 
