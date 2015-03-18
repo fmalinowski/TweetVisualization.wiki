@@ -16,16 +16,28 @@ Fully implemented in order to do the same as TwitterRest. However, due to Twitte
 A few pictures of the online mode:
 
 
+***
+
+
 ![](http://i57.tinypic.com/6qhb40.png)
 General overview of the query "StPatricksDay"
+
+
+***
 
 
 ![](http://i59.tinypic.com/e622r8.png)
 Graph Info window for the query "StPatricksDay"
 
 
+***
+
+
 ![](http://i57.tinypic.com/1z1z32g.png)
 Over the node "StPatricksDay" for the query "StPatricksDay"
+
+
+***
 
 
 ![](http://i58.tinypic.com/suyovb.png)
