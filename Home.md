@@ -21,5 +21,5 @@ Two videos of about 9 minutes are available on youtube to see both the online an
 http://www.youtube.com/watch?v=UKiKa1p0JzQ
 [![Twitter hashtag network visualization (online mode)](http://img.youtube.com/vi/UKiKa1p0JzQ/0.jpg)](http://www.youtube.com/watch?v=UKiKa1p0JzQ)
 
-http://www.youtube.com/watch?v=_T1SQrt-P6U
-[![Twitter hashtag network visualization (offline mode)](http://img.youtube.com/vi/_T1SQrt-P6U/0.jpg)](http://www.youtube.com/watch?v=_T1SQrt-P6U)
+http://www.youtube.com/watch?v=i5Bbf_aIwpA
+[![Twitter hashtag network visualization (offline mode)](http://img.youtube.com/vi/i5Bbf_aIwpA/0.jpg)](http://www.youtube.com/watch?v=i5Bbf_aIwpA)
