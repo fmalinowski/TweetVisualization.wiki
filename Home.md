@@ -1,4 +1,5 @@
 **Welcome to the TweetVisualization wiki!**
+_Project done by Wei Dai and Francois Malinowski for the Network Science class at UC Santa Barbara._
 
 ![](http://i.imgur.com/dtx4BVm.png)
 
