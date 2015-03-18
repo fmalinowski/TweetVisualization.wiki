@@ -7,6 +7,8 @@ This class is used to build the complete offline graph in memory based on the da
 The hashtags are the nodes of the graph. An edge exists between 2 hashtags when those two keywords are present in the same tweet. In addition, the nodes and edges are weighted according to their frequencies across all the tweets.
 If a hashtag appears in a tweet and its node representation does not exist, it is be added to the graph. However if that node is already present in the graph, its weight will be incremented. The same behavior happens with the edges. If two hashtags appear together in the same tweet but there is no existence of an edge between them then that edge is added to the graph. However if the edge is already present in the graph, its weight is incremented. This is the role of the method *populateGraph* in the HashtagGraphBuilder class, which is called during the creation of the SortedHashtagGraph.
 
+![](http://i62.tinypic.com/2cxtj89.png)
+
 Once the SortedHashtagGraph object is completely generated, the sortGraph() method is called. This method sorts all the nodes and edges according to their popularity (weights of nodes and edges) so that a subset of this graph will be generated with only the most common nodes and edges.
 
 **FrontEndGraphBuilder**
