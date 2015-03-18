@@ -37,3 +37,14 @@ Some pictures related to the offline mode:
 
 
 ![](http://i61.tinypic.com/2ywfixj.png)
+The General info window of the graph
+
+![](http://i58.tinypic.com/4vofaf.png)
+Over a node (here "NFL") for the query "NFL"
+
+![](http://i58.tinypic.com/bio0j.png)
+Over an edge (here between "valentinesday" and "valentine") for the query "NFL"
+
+![](http://i60.tinypic.com/9puecp.png)
+Over a node (here "Food") for the query "Food"
+
